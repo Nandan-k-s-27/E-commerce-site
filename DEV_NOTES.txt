@@ -1,0 +1,4 @@
+Notes:
+- Frontend expects backend at http://localhost:4000
+- To use MongoDB Atlas, implement data access in server/index.js and set MONGODB_URI
+- This scaffold uses in-memory products from the image contents: recommended tech stack: React, React Router, Node + Express, MongoDB Atlas
