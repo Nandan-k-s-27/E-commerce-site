@@ -30,11 +30,6 @@ mongodb+srv://smartmeet_user:<db_password>@smartmeetcluster.cjvjdxe.mongodb.net/
 
 **Action Required:** Configure the backend to use MongoDB Atlas connection via environment variables
 
-**Updated Connection String:**
-```
-mongodb+srv://nandanks016_db_user:0nUoGYjkCTKKvofx@cluster02.ytezeeq.mongodb.net/
-```
-
 **Implementation Request:** Replace the initial connection string with the updated credentials and ensure proper environment variable configuration
 
 ---
